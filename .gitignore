@@ -1,0 +1,11 @@
+# Ignore everything
+/*
+
+# Allow source folder
+!/src/
+
+# Allow gitignore
+!/.gitignore
+
+# Allow README
+!/README.md
