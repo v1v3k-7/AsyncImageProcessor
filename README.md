@@ -9,7 +9,7 @@ A Java & JavaFX desktop application built to explore and visually demonstrate **
 - **Auto-Scaled Viewport:** Scales large images to fit inside the application window while preserving aspect ratio.
 
 ## Preview
-![AsyncImageProcessor Preview](assets/asyncImgProcessor.mp4)
+![AsyncImageProcessor Preview](assets/preview.gif)
 
 
 ## Project Structure
